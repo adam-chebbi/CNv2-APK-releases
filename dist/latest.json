@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "versionCode": 106,
+  "apkName": "CafeNoirSystem-1.1.0.apk",
+  "sha256": "ab498ee21d07c9fab006649a6fbc690e130e8ee5df0216346aec4a9a1d4c9200",
+  "notes": "Première version de Café Noir System : application mobile du système de gestion et de caisse, avec mises à jour automatiques.",
+  "mandatory": false,
+  "publishedAt": "2026-12-25T22:44:54.546Z"
+}
