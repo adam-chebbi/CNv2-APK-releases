@@ -1,0 +1,9 @@
+{
+  "version": "1.1.1",
+  "versionCode": 110,
+  "apkName": "CafeNoirSystem-1.1.1.apk",
+  "sha256": "78ee70e1c20207ba0deecb56d5562818935035e361708ed4a82bc4c0ed5c5f77",
+  "notes": "Version 1.1.1 : l'écran pivote désormais en mode paysage sur les téléphones et les tablettes (selon le réglage de rotation automatique de l'appareil).",
+  "mandatory": false,
+  "publishedAt": "2026-12-28T12:38:52.662Z"
+}
