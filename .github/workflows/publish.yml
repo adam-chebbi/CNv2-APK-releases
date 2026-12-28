@@ -1,0 +1,39 @@
+name: Publish release
+
+# The private build repository pushes a tag here with the signed APK and latest.json in dist/;
+# this workflow turns it into a GitHub Release (the app checks releases/latest/download/latest.json).
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Release notes
+        run: |
+          node -e '
+            const m = require("./dist/latest.json");
+            const lines = [
+              `**Café Noir System ${m.version}** (build ${m.versionCode})`,
+              "",
+              m.notes || "Améliorations et corrections.",
+              "",
+              "Installation : télécharger `" + m.apkName + "` sur le téléphone Android puis l’ouvrir.",
+              "Les téléphones déjà équipés proposent la mise à jour automatiquement.",
+              "",
+              "SHA-256 : `" + m.sha256 + "`",
+            ];
+            require("fs").writeFileSync("notes.md", lines.join("\n"));
+          '
+      - uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Café Noir System ${{ github.ref_name }}
+          body_path: notes.md
+          make_latest: true
+          files: dist/*

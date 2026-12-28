@@ -1,0 +1,9 @@
+{
+  "version": "1.1.2",
+  "versionCode": 114,
+  "apkName": "CafeNoirSystem-1.1.2.apk",
+  "sha256": "7aa2f249357fef53b55ac7e1c8a736c0a06d986ed467a8f73f9e26a788b29b58",
+  "notes": "Version 1.1.2 : l'application s'ouvre directement en mode paysage sur les téléphones et les tablettes. Sans connexion, l'écran « Connexion impossible » s'affiche toujours au démarrage.",
+  "mandatory": false,
+  "publishedAt": "2026-12-28T13:29:16.752Z"
+}
